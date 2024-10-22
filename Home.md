@@ -1,0 +1,1 @@
+Seja bem vindo a documentação do aplicativo MafaRace, este é um aplicativo de gerenciamento, criação e execução de corridas de rua contra o tempo.
